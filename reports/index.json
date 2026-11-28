@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261128-221531-3x7q",
+      "title": "Notzwollf",
+      "commanders": [
+        "Notzwollf"
+      ],
+      "guild": {
+        "id": "5342C6BA-AF09-EF11-8465-0228F2FB5E53",
+        "name": "Hold My Glass",
+        "tag": "WINE"
+      },
+      "dateStart": "2026-11-28T22:15:31.000Z",
+      "dateEnd": "2026-11-28T22:58:36.662Z",
+      "dateLabel": "28/11/2026, 22:15:31 - 28/11/2026, 22:58:36",
+      "url": "https://ReisenBagels.github.io/ArcBridgey/?report=20261128-221531-3x7q",
+      "publishedBy": "ReisenBagels",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 5,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 24,
+        "avgEnemySize": 13
+      }
+    },
+    {
       "id": "20261122-001405-jkvd",
       "title": "Alàide",
       "commanders": [
