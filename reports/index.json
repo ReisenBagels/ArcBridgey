@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.33.0"
   },
   "entries": [
+    {
+      "id": "20261205-225204-9lxr",
+      "title": "Alàide",
+      "commanders": [
+        "Alàide"
+      ],
+      "guild": {
+        "id": "5342C6BA-AF09-EF11-8465-0228F2FB5E53",
+        "name": "Hold My Glass",
+        "tag": "WINE"
+      },
+      "dateStart": "2026-12-05T22:52:04.000Z",
+      "dateEnd": "2026-12-05T23:48:46.024Z",
+      "dateLabel": "05/12/2026, 22:52:04 - 05/12/2026, 23:48:46",
+      "url": "https://ReisenBagels.github.io/ArcBridgey/?report=20261205-225204-9lxr",
+      "publishedBy": "ReisenBagels",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 5,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 25,
+        "avgEnemySize": 21
+      }
+    },
     {
       "id": "20261128-221531-3x7q",
       "title": "Notzwollf",
