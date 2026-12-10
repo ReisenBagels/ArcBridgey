@@ -9,6 +9,41 @@
   },
   "entries": [
     {
+      "id": "20261210-205453-l1dm",
+      "title": "Ancient Pandä, Eva Jadesmith",
+      "commanders": [
+        "Ancient Pandä",
+        "Eva Jadesmith"
+      ],
+      "guild": {
+        "id": "90950DCA-01E3-F111-BB23-1221ED2FB4CF",
+        "name": "I Say Bing You Say",
+        "tag": "Bong"
+      },
+      "dateStart": "2026-12-10T20:54:53.000Z",
+      "dateEnd": "2026-12-10T22:02:07.689Z",
+      "dateLabel": "10/12/2026, 20:54:53 - 10/12/2026, 22:02:07",
+      "url": "https://ReisenBagels.github.io/ArcBridgey/?report=20261210-205453-l1dm",
+      "publishedBy": "ReisenBagels",
+      "summary": {
+        "borderlandsPct": 0.10526315789473684,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 17,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 2,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 8,
+        "avgEnemySize": 23
+      }
+    },
+    {
       "id": "20261209-220556-jo3f",
       "title": "Alàide",
       "commanders": [
