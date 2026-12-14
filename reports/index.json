@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261214-000649-au2j",
+      "title": "Alàide, Furry Fluffy Fur",
+      "commanders": [
+        "Alàide",
+        "Furry Fluffy Fur"
+      ],
+      "guild": {
+        "id": "D7F29084-A69C-F111-BB1F-12683E7B69EB",
+        "name": "Downsize",
+        "tag": "XXV"
+      },
+      "dateStart": "2026-12-14T00:06:49.000Z",
+      "dateEnd": "2026-12-14T14:50:08.596Z",
+      "dateLabel": "14/12/2026, 00:06:49 - 14/12/2026, 14:50:08",
+      "url": "https://ReisenBagels.github.io/ArcBridgey/?report=20261214-000649-au2j",
+      "publishedBy": "ReisenBagels",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 21,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 28
+      }
+    },
+    {
       "id": "20261213-221811-bsne",
       "title": "Alàide",
       "commanders": [
