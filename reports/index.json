@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261213-221811-bsne",
+      "title": "Alàide",
+      "commanders": [
+        "Alàide"
+      ],
+      "guild": {
+        "id": "5342C6BA-AF09-EF11-8465-0228F2FB5E53",
+        "name": "Hold My Glass",
+        "tag": "WINE"
+      },
+      "dateStart": "2026-12-13T22:18:11.000Z",
+      "dateEnd": "2026-12-13T23:50:11.348Z",
+      "dateLabel": "13/12/2026, 22:18:11 - 13/12/2026, 23:50:11",
+      "url": "https://ReisenBagels.github.io/ArcBridgey/?report=20261213-221811-bsne",
+      "publishedBy": "ReisenBagels",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 25,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 29,
+        "avgEnemySize": 43
+      }
+    },
+    {
       "id": "20261210-205453-l1dm",
       "title": "Ancient Pandä, Eva Jadesmith",
       "commanders": [
