@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261217-221257-1umw",
+      "title": "Alàide",
+      "commanders": [
+        "Alàide"
+      ],
+      "guild": {
+        "id": "5342C6BA-AF09-EF11-8465-0228F2FB5E53",
+        "name": "Hold My Glass",
+        "tag": "WINE"
+      },
+      "dateStart": "2026-12-17T22:12:57.000Z",
+      "dateEnd": "2026-12-17T23:54:31.119Z",
+      "dateLabel": "17/12/2026, 22:12:57 - 17/12/2026, 23:54:31",
+      "url": "https://ReisenBagels.github.io/ArcBridgey/?report=20261217-221257-1umw",
+      "publishedBy": "ReisenBagels",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 16,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 25,
+        "avgEnemySize": 29
+      }
+    },
+    {
       "id": "20261214-000649-au2j",
       "title": "Alàide, Furry Fluffy Fur",
       "commanders": [
