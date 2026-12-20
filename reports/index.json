@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261219-220648-cq6q",
+      "title": "Alàide",
+      "commanders": [
+        "Alàide"
+      ],
+      "guild": {
+        "id": "5342C6BA-AF09-EF11-8465-0228F2FB5E53",
+        "name": "Hold My Glass",
+        "tag": "WINE"
+      },
+      "dateStart": "2026-12-19T22:06:48.000Z",
+      "dateEnd": "2026-12-19T23:03:23.683Z",
+      "dateLabel": "19/12/2026, 22:06:48 - 19/12/2026, 23:03:23",
+      "url": "https://ReisenBagels.github.io/ArcBridgey/?report=20261219-220648-cq6q",
+      "publishedBy": "ReisenBagels",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 30,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 33,
+        "avgEnemySize": 54
+      }
+    },
+    {
       "id": "20261217-221257-1umw",
       "title": "Alàide",
       "commanders": [
